@@ -1,0 +1,16 @@
+[
+  {
+    "id": "xppuij3",
+    "medicineId": "test",
+    "medicineName": "Alerta de Teste de Sistema",
+    "timestamp": "2026-06-15T21:41:52.995Z",
+    "type": "push"
+  },
+  {
+    "id": "dgwxsx2",
+    "medicineId": "test",
+    "medicineName": "Alerta de Teste de Sistema",
+    "timestamp": "2026-06-15T21:37:23.396Z",
+    "type": "push"
+  }
+]

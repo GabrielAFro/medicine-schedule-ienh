@@ -1,0 +1,10 @@
+[
+  {
+    "endpoint": "https://fcm.googleapis.com/fcm/send/eDm5nCMPEEA:APA91bH-2AylnQNl-_s6wgBUoELNdFjynZK6teuKWvKFScQgGxxuXyzmtUNDjXloVT1EfeyerXWxiMpgHDgt2-tvIuvGC44MttvHSJWfy1DmBpIaDfayG3KGf0j5LjI9t0z0NVfrTMGg",
+    "expirationTime": null,
+    "keys": {
+      "p256dh": "BBsfYwZ5WZ5T54YxtuvGCwTyFddC7bDpcrYQmRMNHkZL0w28Be736i5ip-gIlE3DoEhWFRa2JoxZOyaD_Z3ngVY",
+      "auth": "vn_WaWE7GUSI32xN8Vx2aw"
+    }
+  }
+]
